@@ -52,6 +52,7 @@ THEMES = (DARK, LIGHT)
 HEADER = {
     "handle": "@thefarrukhdev",
     "where": "TASHKENT, UZ  ·  UTC+5",
+    "status": "OPEN TO REMOTE & FREELANCE",
     "name": "Farrukh Jumayev",
     "tagline": (
         "Full-stack engineer, frontend first. I build and ship",
@@ -79,12 +80,12 @@ WORK = (
         "meta": "NOW  ·  2026",
         "title": "INTELLEX GROUP",
         "desc": (
-            "Corporate site for an IT",
-            "company and venture studio.",
-            "Three locales, on Vercel.",
+            "Site for an engineering studio",
+            "in Samarkand. Three locales,",
+            "server-rendered, on Vercel.",
         ),
         "stack": ("Next.js 16", "React 19", "Tailwind CSS v4", "next-intl · uz / ru / en"),
-        "domain": "intellexgroup.uz",
+        "domain": "intellexgroup-uz.vercel.app",
         "crop": (0, 0, 1440, 900),
     },
     {
@@ -266,7 +267,12 @@ def header(t: Theme) -> Svg:
     svg.card()
     pad, rule, grid = 48, 64, 312
     svg.text(pad, rule - 25, h["handle"], "mt")
-    svg.text(W - pad, rule - 25, h["where"], "mt", "end")
+    # SVG collapses runs of whitespace, so measure the collapsed string
+    right = " ".join(f'{h["status"]}  ·  {h["where"]}'.split())
+    svg.text(W - pad, rule - 25, right, "mt", "end")
+    # mono advance = 0.6em + letter-spacing (15px, 1.4px)
+    sq_x = W - pad - len(right) * (15 * 0.6 + 1.4) - 14
+    svg.add(f'<rect x="{sq_x:g}" y="{rule - 36}" width="8" height="8" fill="{t.accent}"/>')
     svg.line(0, rule, W, rule)
     svg.text(pad - 4, 176, h["name"], "s-name")
     for i, line in enumerate(h["tagline"]):

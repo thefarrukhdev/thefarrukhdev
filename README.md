@@ -9,7 +9,7 @@ I'm a full-stack engineer in Tashkent who spends most of the day on the frontend
 </p>
 
 <p>
-<a href="https://www.intellexgroup.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-intellex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-intellex-light.svg" /><img width="100%" src="assets/work-intellex-dark.svg" alt="INTELLEX GROUP: corporate site for an IT company and venture studio. Next.js 16, React 19, Tailwind CSS v4, next-intl." /></picture></a>
+<a href="https://intellexgroup-uz.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-intellex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-intellex-light.svg" /><img width="100%" src="assets/work-intellex-dark.svg" alt="INTELLEX GROUP: site for an engineering studio in Samarkand. Next.js 16, React 19, Tailwind CSS v4, next-intl." /></picture></a>
 </p>
 
 <p>
@@ -43,6 +43,8 @@ Also shipped: **Safaar**, a hotel and travel booking monorepo (Next.js, NestJS, 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-contact-light.svg" /><img width="100%" src="assets/section-contact-dark.svg" alt="04 Contact" /></picture>
 </p>
+
+Open to remote roles and freelance projects. Telegram is the fastest way to reach me.
 
 **[thefarrukhdev.vercel.app](https://thefarrukhdev.vercel.app)** · [Telegram](https://t.me/Farrukh_Djumayev) · [LinkedIn](https://www.linkedin.com/in/farrukhdjumayev) · [X](https://x.com/FarrukhDjumayev) · [the.farrukh.dev@gmail.com](mailto:the.farrukh.dev@gmail.com)
 
