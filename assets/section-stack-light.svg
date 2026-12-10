@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="03 STACK">
+<title>03 STACK</title>
+<style>
+@font-face{font-family:"M";src:url(data:font/woff2;base64,d09GMgABAAAAAAOgABAAAAAABmwAAANGAAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVF4AZBEICoUQhCoBNgIkAxQLFAAEIAVyByAMBxvaBFFULl4gvjywyZBZuP4reiKOimxDLYZnxbds/DD/FoPD6bZG8cgcD19r/3lu97xPs0AEltEJCKEGQJ+orUwLssbiykpN0/4HgC0LzTjFwGnXBL6a/2P2p5WU3lk62sTWd9TYz8+WIgd4lwkcvRO31F6iOPEQn+fFQIsKLOMw+t59AgPZDzyg3XQ4nbMc6KjBlE8cvPGuQKAZIAmhJgSadNNDzFuwbJ0GBVQAgSYDDJJSirU4tvvcCZ0SQdtF2hKP1Eh30iYspcOxw5iYRaKREsMVLJmDt/WyLr/6H/KrGIaANCB9g15qQmiQ0E5GP+niwUPnAv++fCxaCnW6GCIhRRGPiB3Eu8huJ73uAiPf6kJg0nIDJeh3FVahlVYyehllrNnmWmpdxQmsfW/1l8KzVdDzh6gqLREaQRs0x0dEF0ABsiRwwVlQ5Nyw39ir+dCGNi2a9SprzYs9iNq+OrzcCdsO3QBdF4dtWJ+Jzz6j7V6ez5Ev71LezUnT5ULvANKlwO4OUl7iWNbKVG6FbYpCt0BTvtunjJPLEm2oZkULCimYcP3ppEBTNNdUtJBSUNpQb+RWreE7H3HZ5d1z6S2d60ChAtoUG+HR3LqADI49ess322+Soxly9T99CgOM+evp67f4yO/v94rZzZ/rpwqznkTCxB+2ORmuIKW16QRJfopOl+bxk9qYSqOTy3ValV2lG6T9cqqYhp9K88C2b2KTGyvJntfUm7OD997DPjDSohJbHEVsEdvUerVJKWawtG+5Hjaip26VC0JpjjbTr4FNW0QahVymEfOYbO1PvqeF6G7aFOJogQuqxce+f3wfLww1NycQZrQanTDNI70hK5BQp9E6STutcygsDqVGaaE8MvLfrtGtK+i6x4LoZU55ZVIdUxoMSpXeLBPMq9Wr7LHXh0Fr5rF338p9w25GoBYl8wI4qBJIE4qOM7Wz5bR/G3L+C7795ODPWfQzpvovjUq/o04CwcdUXtpkjEFp1HOUIvgDthhjk20WmWiVBQg0GiaDoFs1c2RRNEpaYOKCZlrkixDYEu3yf1tpMsAa+x103jG7nbHRfocddMg5i52z2zGH7bXGScftdkIGqhlzqeTzqK6/uA8AAA==) format("woff2")}
+
+.s{font-family:"S",Onest,Inter,"Segoe UI",system-ui,sans-serif}
+.m,.mt,.ml,.ms,.mc,.mx{font-family:"M","JetBrains Mono",ui-monospace,Menlo,monospace}
+.s-name{font-family:"S",sans-serif;font-size:92px;font-weight:600;letter-spacing:-3.2px;fill:#08090c}
+.s-h1{font-family:"S",sans-serif;font-size:44px;font-weight:600;letter-spacing:-1.4px;fill:#08090c}
+.s-h2{font-family:"S",sans-serif;font-size:34px;font-weight:600;letter-spacing:-0.9px;fill:#08090c}
+.s-tag{font-family:"S",sans-serif;font-size:26px;letter-spacing:-0.3px;fill:#66655f}
+.s-body{font-family:"S",sans-serif;font-size:23px;letter-spacing:-0.2px;fill:#66655f}
+.s-val{font-family:"S",sans-serif;font-size:22px;font-weight:600;letter-spacing:-0.4px;fill:#08090c}
+.mt{font-size:15px;letter-spacing:1.4px;fill:#66655f}
+.ml{font-size:15px;letter-spacing:1.8px;fill:#66655f}
+.ms{font-size:16px;fill:#66655f}
+.mx{font-size:18px;fill:#08090c}
+.mc{font-size:18px;fill:#a3a199}
+.m-sec{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#08090c}
+.m-num{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#a3a199}
+</style>
+<text x="0" y="34" class="m-num">03</text>
+<text x="44" y="34" class="m-sec">STACK</text>
+<line x1="127" y1="28.5" x2="1200" y2="28.5" stroke="#d8d6ce"/>
+</svg>

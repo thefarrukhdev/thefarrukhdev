@@ -1,141 +1,49 @@
-<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
-<div align="center">
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img width="100%" src="assets/header-dark.svg" alt="Farrukh Jumayev. Full-stack engineer, frontend first. Now at INTELLEX GROUP. Tashkent, Uzbekistan." /></picture>
+</p>
 
-<img width="100%" src="assets/header.svg" alt="Farrukh Djumayev - Full Stack Software Engineer — TypeScript, Next.js &amp; PostgreSQL" />
+I'm a full-stack engineer in Tashkent who spends most of the day on the frontend. Right now I build the web platform at **[INTELLEX GROUP](https://www.intellexgroup.uz)**. Before that I shipped a university alumni portal, the School 21 career hub and a hotel booking platform. I studied at **School 21 (42 Network)**: C, Unix and algorithms, taught through peer review instead of lectures.
 
-<img src="assets/hero.svg" width="100%" alt="Farrukh Jumayev - Full Stack Software Engineer Overview" />
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg" /><img width="100%" src="assets/section-work-dark.svg" alt="01 Selected work" /></picture>
+</p>
 
-<br/>
+<p>
+<a href="https://www.intellexgroup.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-intellex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-intellex-light.svg" /><img width="100%" src="assets/work-intellex-dark.svg" alt="INTELLEX GROUP: corporate site for an IT company and venture studio. Next.js 16, React 19, Tailwind CSS v4, next-intl." /></picture></a>
+</p>
 
-<img src="assets/chip-location.svg" height="34" alt="Tashkent, Uzbekistan" />
-<img src="assets/chip-school.svg" height="34" alt="School 21 · 42 Network" />
-<a href="https://thefarrukhdev.vercel.app"><img src="assets/chip-portfolio.svg" height="34" alt="thefarrukhdev.vercel.app" /></a>
-<img src="assets/chip-status.svg" height="34" alt="Open to new challenges" />
+<p>
+<a href="https://kualumni.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-kualumni-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-kualumni-light.svg" /><img width="49%" src="assets/work-kualumni-dark.svg" alt="Kokand University alumni and careers portal. React, TypeScript, TanStack Query." /></picture></a>
+<a href="https://careerhub.21-school.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-careerhub-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-careerhub-light.svg" /><img width="49%" src="assets/work-careerhub-dark.svg" alt="CareerHub21: connects School 21 graduates with hiring partners. Next.js, Django REST, shadcn/ui." /></picture></a>
+</p>
 
-</div>
+Also shipped: **Safaar**, a hotel and travel booking monorepo (Next.js, NestJS, PostgreSQL) · **[BunkerStroy](https://bunkerstroy.uz)**, a B2B building-materials marketplace.
 
-<br/>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-oss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-oss-light.svg" /><img width="100%" src="assets/section-oss-dark.svg" alt="02 Open source" /></picture>
+</p>
 
-<!-- ═══════════════════════════ 01 ABOUT ═══════════════════════════ -->
-<img src="assets/section-about.svg" width="100%" alt="01 · About" />
+<p>
+<a href="https://github.com/thefarrukhdev/agyhub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-agyhub-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss-agyhub-light.svg" /><img width="100%" src="assets/oss-agyhub-dark.svg" alt="agyhub: terminal session manager for Google Antigravity. Python, zero dependencies." /></picture></a>
+</p>
 
-<div align="center">
+- **[fde](https://github.com/thefarrukhdev/fde)**: my Hyprland desktop, built from modular QML components.
+- **[ReactDev](https://github.com/thefarrukhdev/ReactDev)**: accessible React and Tailwind components and hooks I reuse across projects.
+- **[farrukh-terminal](https://github.com/thefarrukhdev/farrukh-terminal)**: zsh and terminal dotfiles.
+- **[portfolio](https://github.com/thefarrukhdev/portfolio)**: source of [thefarrukhdev.vercel.app](https://thefarrukhdev.vercel.app).
 
-<br/>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg" /><img width="100%" src="assets/section-stack-dark.svg" alt="03 Stack" /></picture>
+</p>
 
-### Full Stack Software Engineer — TypeScript · Next.js · Node.js · PostgreSQL
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" /><img width="100%" src="assets/stack-dark.svg" alt="Frontend: Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, Zustand, React Hook Form + Zod. Backend: NestJS, Node.js, PostgreSQL, Prisma, Python, FastAPI. Infra: Linux, Docker, Vercel, Cloudflare, Railway, GitHub Actions." /></picture>
+</p>
 
-I architect resilient backend services, high-performance web applications, and scalable distributed architectures with clean modular design and strict end-to-end type safety.<br/>
-Experienced in shipping production platforms including institutional career portals, booking engines, and B2B marketplaces from database schema to responsive UI.<br/>
-Backed by strong computer science and systems foundations (C, algorithms, memory management, Unix) honed through **School 21 (42 Network)**.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-contact-light.svg" /><img width="100%" src="assets/section-contact-dark.svg" alt="04 Contact" /></picture>
+</p>
 
-⚡ High Performance &nbsp;·&nbsp; 🧩 Scalable Architecture &nbsp;·&nbsp; 🛡️ Strict Type-Safety &nbsp;·&nbsp; 🎯 Core Web Vitals (95+)
+**[thefarrukhdev.vercel.app](https://thefarrukhdev.vercel.app)** · [Telegram](https://t.me/Farrukh_Djumayev) · [LinkedIn](https://www.linkedin.com/in/farrukhdjumayev) · [X](https://x.com/FarrukhDjumayev) · [the.farrukh.dev@gmail.com](mailto:the.farrukh.dev@gmail.com)
 
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════ 02 SKILLS ═══════════════════════════ -->
-<img src="assets/section-stack.svg" width="100%" alt="02 · Skill Ecosystem" />
-
-<div align="center">
-
-<br/>
-
-<img src="assets/label-frontend.svg" height="30" alt="Frontend & UI Engineering" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,html,css,tailwind,redux&theme=dark&perline=9" alt="React, Next.js, TypeScript, JavaScript, Vite, HTML5, CSS3, Tailwind CSS, Redux" />
-
-<br/><br/>
-
-<img src="assets/label-backend.svg" height="30" alt="Backend & Systems" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=python,nodejs,nestjs,postgres,redis,c,cpp&theme=dark&perline=7" alt="Python, Node.js, NestJS, PostgreSQL, Redis, C, C++" />
-
-<br/><br/>
-
-<img src="assets/label-devops.svg" height="30" alt="DevOps & Tooling" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,docker,linux,nginx,npm,figma&theme=dark&perline=8" alt="Git, GitHub, Vercel, Docker, Linux, Nginx, npm, Figma" />
-
-<br/><br/>
-
-<img src="assets/label-paradigms.svg" height="30" alt="Architecture & Paradigms" />
-<br/><br/>
-<img src="assets/pills.svg" width="100%" alt="Monorepos, Design Systems, Glassmorphism, Component Architecture, REST APIs, Responsive UI, Zustand, TanStack Query, Redux Toolkit, ShadCN UI, Radix UI, Axios, ITCSS" />
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════ 03 METRICS ═══════════════════════════ -->
-<img src="assets/section-metrics.svg" width="100%" alt="03 · Live Metrics" />
-
-<div align="center">
-
-<br/>
-
-<img width="98%" src="https://streak-stats.demolab.com/?user=thefarrukhdev&hide_border=true&background=0D1117&ring=8B5CF6&fire=38BDF8&currStreakNum=FFFFFF&currStreakLabel=38BDF8&sideNums=FFFFFF&sideLabels=8B5CF6&dates=8B949E&border_radius=10" alt="GitHub Streak" />
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thefarrukhdev/thefarrukhdev/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thefarrukhdev/thefarrukhdev/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Contribution snake eating GitHub contribution graph" src="https://raw.githubusercontent.com/thefarrukhdev/thefarrukhdev/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════ 04 PROJECTS ═══════════════════════════ -->
-<img src="assets/section-projects.svg" width="100%" alt="04 · Featured Projects" />
-
-<div align="center">
-
-<br/>
-
-<a href="https://safaar.uz"><img width="49%" src="assets/card-safaar.svg" alt="Safaar Platform · Hotel & Travel Booking Monorepo · Next.js, NestJS, TypeScript, PostgreSQL, Tailwind CSS" /></a>
-<a href="https://careerhub.21-school.uz"><img width="49%" src="assets/card-careerhub.svg" alt="School 21 CareerHub · Talent Marketplace & Student Career Platform · Next.js, TypeScript, Tailwind CSS, ShadCN UI" /></a>
-
-<a href="https://thefarrukhdev.vercel.app"><img width="49%" src="assets/card-portfolio.svg" alt="Developer Portfolio · Personal Engineering Showcase · Next.js 15, React 19, TypeScript, Tailwind CSS" /></a>
-<a href="https://kualumni.uz"><img width="49%" src="assets/card-kokand.svg" alt="Kokand University Portal · Campus Services & Alumni Community Platform · React, TypeScript, Tailwind CSS, ShadCN UI" /></a>
-
-<a href="https://github.com/thefarrukhdev/agychat"><img width="98%" src="assets/card-agychat.svg" alt="agychat · Terminal Session Manager for Google Antigravity · Python, CLI Tooling, Rich CLI" /></a>
-
-<br/>
-
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **School 21 CareerHub** | Institutional talent marketplace connecting 500+ tech engineers with employers | `Next.js 15` · `TypeScript` · `Tailwind CSS` · `shadcn/ui` | [Live](https://careerhub.21-school.uz) |
-| **Safaar Platform** | Hotel accommodation & reservation monorepo | `Next.js 15` · `NestJS` · `TypeScript` · `PostgreSQL` | [Live](https://safaar.uz) · [Code](https://github.com/thefarrukhdev/safaar) |
-| **Developer Portfolio** | Personal developer portfolio & interactive engineering showcase | `Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS` | [Live](https://thefarrukhdev.vercel.app) · [Code](https://github.com/thefarrukhdev/portfolio) |
-| **Kokand University Portal** | Academic analytics and graduate vacancy hub | `React` · `TypeScript` · `Tailwind CSS` · `REST APIs` | [Live](https://kualumni.uz) · [Code](https://github.com/thefarrukhdev/kokand_university) |
-| **agychat** | Lightweight CLI session manager for Google Antigravity | `Python` · `CLI Tooling` · `Rich` | [Code](https://github.com/thefarrukhdev/agychat) |
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════ 05 CONNECT ═══════════════════════════ -->
-<img src="assets/section-connect.svg" width="100%" alt="05 · Connect" />
-
-<div align="center">
-
-<br/>
-
-<a href="https://thefarrukhdev.vercel.app"><img src="assets/social-portfolio.svg" height="52" alt="Portfolio · thefarrukhdev.vercel.app" /></a>
-<a href="https://t.me/Farrukh_Djumayev"><img src="assets/social-telegram.svg" height="52" alt="Telegram · @Farrukh_Djumayev" /></a>
-<a href="https://x.com/FarrukhDjumayev"><img src="assets/social-x.svg" height="52" alt="X · @FarrukhDjumayev" /></a>
-
-<a href="https://instagram.com/farrukh.djumayev"><img src="assets/social-instagram.svg" height="52" alt="Instagram · farrukh.djumayev" /></a>
-<a href="mailto:the.farrukh.dev@gmail.com"><img src="assets/social-email.svg" height="52" alt="Email · the.farrukh.dev@gmail.com" /></a>
-
-<br/><br/>
-
-<sub>Built in Tashkent · shipped with Next.js, Node.js &amp; TypeScript.</sub>
-
-<img width="100%" src="assets/footer.svg" alt="" />
-
-</div>
+<sub>English · O'zbekcha · Русский</sub>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="02 OPEN SOURCE">
+<title>02 OPEN SOURCE</title>
+<style>
+@font-face{font-family:"M";src:url(data:font/woff2;base64,d09GMgABAAAAAAQgABAAAAAAB4gAAAPHAAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVF4AbBEICocUhXoBNgIkAxoLGgAEIAVyByAMBxu4BVGUDsp2kJ8Jmcpgj8VSQlyUw0WT0bY4hlKL59/n4qHay3y7/yi1KjTjGRQIQxcKj1CtKYdtxVjGJ0JF5v5nLv1J7gYHBYYDSvgY2qbEOLdV700YQqEAUJGbI1ThIoQDvPoFWgkc838/XxeFYcNZtNgQ77uLTIui0AqQ0YAH9GhdtjPA+v8LN/g3Nw15OlTBoJeX0MGtdyDQDUghtAuBTtPSIJsmRwBOKVD/AxDotKoAatFf2HHz2AAk2GHNLrmHHIGQvEKrAWyjwXEEsmAAkg4kGUZubQD4gnnB5s//p0xHlFgxchV97Z8nzHm7xDAMy9CTzq4xBPj15c+QcKHVpCIoMko8AMQRQPygkVrzTYKN+v58sKlv4msD/b3ADjAoAibNqyCjZ+ThF6wVSOkuvs/Q96qX3el2l7vURQi6dYhahSN0g3FgEMQkQNwAgAIa0fGJDSgbozTN/ImSqKgw6enw08XoqpJksVAqaJEK23olzTvPnyPY8osX4t1nz0C0/Fy08xTQpWfi3ReIeOnpU1s3SGDHoIDziOuPHZhigajhXBPUX40OdcizDoujFaqQFhGJUCwqsowieW+gRsRXGC+WJV56JjGpQo8OCa4PZgaaTRkMiBjHEKFY0CHs6GkyGVU7d5Dlu+qi27B0S4xUPSlwmkQvSJHQaQEp8K/Pv66vLMHp/8W6EijHNVUqGlgbp6iH63Bco0xez/IUw+E4x1J2ioNoDEfxjLyhUQZt3qv67J8LvAWY3Qf866n3QwkCC+rJOa7iGO+G4rHi3GMoxjVUyqJSZfUNcIBisrMyAPNYD05xlI06PLiOhqCgQ93r74ZWhaqRY1VNaIzhTMn8GdxkISmTGT+j/nif2WaFsp62ObrZ6LN0z65yXLW5pdGbdLjeqNmCcpaOcnWNlFfbaD1tItUlZeytljRbnKfXiitCjRVs02gPVPMqhsB1jFpWWs7ea023xLn7bYS6pq0SinX0DjVH8VGEzkgSuJFY7paeQQ2KvkWhbGIZTtkIXXpDM8vSyDGssimfcxAWB8mQllcBC/BfyUhKMiRvl0Wgru79jz15QwnJGXWMxUzzCKtpapPruaYP/EAUO21zXrzu5PgAUD8K5Lrg87SPjeHE73as+Qu/jy8cA/4wK1ks9V/mod/QKkFwR5hyR08h6wIIUocuzqvWdorXqWPB8+jhBqStwbBK1FktNmCidEi9cHxBt976osH2ESe1/bfkf+rTrtO4Ps1GVGnXrVOXMVZjmvXp1spnUL9mAzCgtpPllPuE/D+9sg8A) format("woff2")}
+
+.s{font-family:"S",Onest,Inter,"Segoe UI",system-ui,sans-serif}
+.m,.mt,.ml,.ms,.mc,.mx{font-family:"M","JetBrains Mono",ui-monospace,Menlo,monospace}
+.s-name{font-family:"S",sans-serif;font-size:92px;font-weight:600;letter-spacing:-3.2px;fill:#f6f5f1}
+.s-h1{font-family:"S",sans-serif;font-size:44px;font-weight:600;letter-spacing:-1.4px;fill:#f6f5f1}
+.s-h2{font-family:"S",sans-serif;font-size:34px;font-weight:600;letter-spacing:-0.9px;fill:#f6f5f1}
+.s-tag{font-family:"S",sans-serif;font-size:26px;letter-spacing:-0.3px;fill:#8b8a84}
+.s-body{font-family:"S",sans-serif;font-size:23px;letter-spacing:-0.2px;fill:#8b8a84}
+.s-val{font-family:"S",sans-serif;font-size:22px;font-weight:600;letter-spacing:-0.4px;fill:#f6f5f1}
+.mt{font-size:15px;letter-spacing:1.4px;fill:#8b8a84}
+.ml{font-size:15px;letter-spacing:1.8px;fill:#8b8a84}
+.ms{font-size:16px;fill:#8b8a84}
+.mx{font-size:18px;fill:#f6f5f1}
+.mc{font-size:18px;fill:#55544f}
+.m-sec{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#f6f5f1}
+.m-num{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#55544f}
+</style>
+<text x="0" y="34" class="m-num">02</text>
+<text x="44" y="34" class="m-sec">OPEN SOURCE</text>
+<line x1="202.6" y1="28.5" x2="1200" y2="28.5" stroke="#24262c"/>
+</svg>

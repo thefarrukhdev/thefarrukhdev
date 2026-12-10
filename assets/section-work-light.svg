@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="01 SELECTED WORK">
+<title>01 SELECTED WORK</title>
+<style>
+@font-face{font-family:"M";src:url(data:font/woff2;base64,d09GMgABAAAAAAREABAAAAAAB9QAAAPsAAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVF4AZBEICodghhIBNgIkAx4LHgAEIAVyByAMBxvMBVGUDsp+kK8SOCdWYYl/QkqFoBhwyCk3i9tthU0oS4L+UX+eCf6fH1fnvv9nVlIFEbtSl0NidALjbhr8vM71UoX8hjPBvWKp/V/z4MHUxnPfb0SmE9vwkfFsWOHh8/b2N+IB7nyXQDTL8sDDjKOUst//ALCFK4GjtaW0ph5cTr82pvEa4iFe35gLLPrAHjjBwMbeIAW6gRZgINJzLsBZK9uYAiJx+XUCCCQCACMSTwTiFSqmzeErhggeEE0AQCBetVrmkV7UWT/UA9f9CNT3sU5tC8DuWAVgQiquBfLSC2CIw9JSdnwCcEmplRqK7KG51OjFtG73s5YKEIllIJMDlexqbRuigF9fXkalIEH56hmw4rUNLQB9gLPa7bUQhE/Nh2BGF18vaTZvFpAqlQOl2gzxCSpWlmx8rQZ4ETjgp/56cO7IgT07CR9PlEgBkgygEGRCHfQAAI8M40SS6mzPEXx1pe/LaBkjuRh1LjI7IvXasQwhMSNqYMRNnbL6jYMDSjh/eIg29/chfv6A3tgDm9tHm4cUmtvbQ+IprSk2utSsFTpp6CfKgAx6RCDzySBAlai8guZpgRoWMRBWvVpfWlXhlQRFX7xMJ4yMFnSlJQl5KCwWdWk1UGGMJalBYalK9vehF5pigBahGlT94MkTuPfsWXStQr5yUVV0zcOnT6/efvz4elVG6y/b2KHmd9HmNsxtIQqJi6kyJELAe31SXZjDms+y9TmQj9QVKmuwhyirWyeE1MoV1Zg3WQjLEmzymsgBansm3qKoqZVDlW1ni0pbb022ahsgg7Mh2Eg8bpKMhy03QpPXnPc0I5wh9HJQhdd1vdA2fKzZmWj9EG7nYBC/5uEgG6kplH+TIa+uQQnA4sU2QAwOsSZi8pgGH6s3iwB/Aaqc4nqlqtrs8bXjS/fNHZuqYfXqmtbq0LNWu3YN8rla8jUVDK/xmK1mh1GTk4e3GuI8V0OdblZZWluA6wY7oPxqi4HVWzTy3Hz8qzHedTXY7TFoKpoK4Wz9K/eb+7oO3TsuVUdfMWVGxWYGUq3R1cbo1ICbYWjsK9poruS435h61atCyM6mkVTIZm1Qquqwhahq0WO11QNfLbFgVR2W+Awun9FidN0qTGL/R1Mx0RDdnV8K+D4bP91qej0xufaSowMg+iNgw3fEXL3Unuv8i3DuA+Dh7u1DgPfehWR5+W899goEGQBhz7DYPk+XlwLhWopV4JWr0qTKoPwVLhp5ZvEAgWSNHACBegH9hNTiMMl4JQSJkvF+hpBCyden7py/dF6zVsO61BtQplm7Vm2GuA2p16VdI06vbvV6CAEQPchzSjxUdPcb) format("woff2")}
+
+.s{font-family:"S",Onest,Inter,"Segoe UI",system-ui,sans-serif}
+.m,.mt,.ml,.ms,.mc,.mx{font-family:"M","JetBrains Mono",ui-monospace,Menlo,monospace}
+.s-name{font-family:"S",sans-serif;font-size:92px;font-weight:600;letter-spacing:-3.2px;fill:#08090c}
+.s-h1{font-family:"S",sans-serif;font-size:44px;font-weight:600;letter-spacing:-1.4px;fill:#08090c}
+.s-h2{font-family:"S",sans-serif;font-size:34px;font-weight:600;letter-spacing:-0.9px;fill:#08090c}
+.s-tag{font-family:"S",sans-serif;font-size:26px;letter-spacing:-0.3px;fill:#66655f}
+.s-body{font-family:"S",sans-serif;font-size:23px;letter-spacing:-0.2px;fill:#66655f}
+.s-val{font-family:"S",sans-serif;font-size:22px;font-weight:600;letter-spacing:-0.4px;fill:#08090c}
+.mt{font-size:15px;letter-spacing:1.4px;fill:#66655f}
+.ml{font-size:15px;letter-spacing:1.8px;fill:#66655f}
+.ms{font-size:16px;fill:#66655f}
+.mx{font-size:18px;fill:#08090c}
+.mc{font-size:18px;fill:#a3a199}
+.m-sec{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#08090c}
+.m-num{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#a3a199}
+</style>
+<text x="0" y="34" class="m-num">01</text>
+<text x="44" y="34" class="m-sec">SELECTED WORK</text>
+<line x1="227.8" y1="28.5" x2="1200" y2="28.5" stroke="#d8d6ce"/>
+</svg>

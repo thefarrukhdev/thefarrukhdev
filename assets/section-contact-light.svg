@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="04 CONTACT">
+<title>04 CONTACT</title>
+<style>
+@font-face{font-family:"M";src:url(data:font/woff2;base64,d09GMgABAAAAAANQABAAAAAABjAAAAL2AAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVF4AZBEICoRUg2kBNgIkAxQLFAAEIAVyByAMBxuZBFGUD8YjiJ8JmZsK7ZXYF+Mbv66uiGB9p8nhIprHDDue///9aPvc90clOZ4mk0QTnkQbjU7opMkkEknESoOqEU+z1rdiW3uYRxKZIYlleffm2v9YjYXn28/dTewQ15nfIaL/f9QitI02a3jkrQRE27IpZA2Rzf/NtOlpmG3xSANbm8aigKMB9F+Gy6NubLAD74QOaAEeiJ2t83RnyVK+fFiMViAYB5SIARGMWuKgQ7XOBJIO+h4QjNrBxVD6GVfWvwdsIux4V+do3QB1rQIcgcu5hDD7gGKEiWMFhw8A3oFNJm3j30vbgGsgUDvqEzbhRQwrzGOxDXP1ePoR/r68jKbEoAUeBpUu6+QSkA9o6bBepeCA0xeCK2gHeIHv5ZwE0ywsNvHFcqW+SS+J9J7b/+Dn8ea1f9zfF/ZPIj1TiBEwCyZxG78BHWhKRIkmdK3tFAjLMjJSBBkpSUmIm8xZSeau7SYhBlGiadHkApq+9eececuWrX4/ZJsDAWTz+cCo2S+yekGZfMgWgMjk9SIuom5YFOKI6OuOKnJqONN0gF08FVcEk4GIQ737jPUFml+R7RmYnpJhEtxEawBBxJoPO8NUe5PGkGhUNwHxc+jkKbTQ+h7zMzj5TvGZSJ8qKupb/rUKyVK7lMb9RErhWwhhxBIKz+uNRKMhWD+gJ1iOr9PPGyU0Iwbz4eP4UR6nlzVadTMTkrGjXHa7+gY0CgndLt6JEFO0KjQKD2AxneFRjWb6fv1caNQGLLcmSFhc41/jLkvpTMeKVLaEjUTGSNbRuRzTGGLEsqU6GdT2DuqMul41paH5K4RFhaDQP2ARJ67fOOzYdGul7rXu54N5J+gJamf38ZTkmknd9W+4tR/w2X3zBr4bT7cJ+/+1o75gUIHwFso6g1AlawfCySK0coEvWMgMDEAwYg0Lwo4NOICVbkSZJBSEcZNgtwRP4Qu/d5pih5G9o7+btY+5vbOjk5+mn7Wbs62Rp7u1BxboLwsvVX0Wu9cdAAA=) format("woff2")}
+
+.s{font-family:"S",Onest,Inter,"Segoe UI",system-ui,sans-serif}
+.m,.mt,.ml,.ms,.mc,.mx{font-family:"M","JetBrains Mono",ui-monospace,Menlo,monospace}
+.s-name{font-family:"S",sans-serif;font-size:92px;font-weight:600;letter-spacing:-3.2px;fill:#08090c}
+.s-h1{font-family:"S",sans-serif;font-size:44px;font-weight:600;letter-spacing:-1.4px;fill:#08090c}
+.s-h2{font-family:"S",sans-serif;font-size:34px;font-weight:600;letter-spacing:-0.9px;fill:#08090c}
+.s-tag{font-family:"S",sans-serif;font-size:26px;letter-spacing:-0.3px;fill:#66655f}
+.s-body{font-family:"S",sans-serif;font-size:23px;letter-spacing:-0.2px;fill:#66655f}
+.s-val{font-family:"S",sans-serif;font-size:22px;font-weight:600;letter-spacing:-0.4px;fill:#08090c}
+.mt{font-size:15px;letter-spacing:1.4px;fill:#66655f}
+.ml{font-size:15px;letter-spacing:1.8px;fill:#66655f}
+.ms{font-size:16px;fill:#66655f}
+.mx{font-size:18px;fill:#08090c}
+.mc{font-size:18px;fill:#a3a199}
+.m-sec{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#08090c}
+.m-num{font-family:"M",monospace;font-size:17px;letter-spacing:2.4px;fill:#a3a199}
+</style>
+<text x="0" y="34" class="m-num">04</text>
+<text x="44" y="34" class="m-sec">CONTACT</text>
+<line x1="152.2" y1="28.5" x2="1200" y2="28.5" stroke="#d8d6ce"/>
+</svg>
