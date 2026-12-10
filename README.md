@@ -24,7 +24,7 @@ Also shipped: **Safaar**, a hotel and travel booking monorepo (Next.js, NestJS, 
 </p>
 
 <p>
-<a href="https://github.com/thefarrukhdev/agyhub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-agyhub-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss-agyhub-light.svg" /><img width="100%" src="assets/oss-agyhub-dark.svg" alt="agyhub: terminal session manager for Google Antigravity. Python, zero dependencies." /></picture></a>
+<a href="https://github.com/thefarrukhdev/agyhub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-agyhub-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss-agyhub-light.svg" /><img width="100%" src="assets/oss-agyhub-dark.svg" alt="agyhub: terminal session manager for Google Antigravity. Python CLI and TUI." /></picture></a>
 </p>
 
 - **[fde](https://github.com/thefarrukhdev/fde)**: my Hyprland desktop, built from modular QML components.

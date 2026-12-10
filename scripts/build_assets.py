@@ -110,23 +110,23 @@ WORK = (
 )
 
 AGYHUB = {
-    "meta": "PYTHON  ·  ZERO DEPENDENCIES",
+    "meta": "PYTHON  ·  CLI + TUI",
     "title": "agyhub",
     "desc": (
         "Terminal session manager for",
-        "Google Antigravity: list, search,",
-        "tag, pin and resume past sessions.",
-        "Interface in en / ru / uz.",
+        "Google Antigravity: search, tag,",
+        "pin and resume sessions, switch",
+        "accounts. Interface in en / ru / uz.",
     ),
     "domain": "github.com/thefarrukhdev/agyhub",
     "commands": (
         ("agyhub", "list recent sessions"),
         ('agyhub -s "vercel"', "search by prompt or tag"),
         ("agyhub 3", "resume session #3"),
-        ("agyhub 3 -t deploy", "name a session"),
-        ("agyhub 3 --pin", "keep it on top"),
+        ('agyhub -t "deploy" 3', "name a session"),
+        ("agyhub --pin 3", "keep it on top"),
         ("agyhub --lang uz", "switch interface language"),
-        ("agyhub -c", "quotas across saved accounts"),
+        ("agyhub --limits", "quotas across saved accounts"),
     ),
 }
 
