@@ -6,7 +6,7 @@ embedded as WOFF2, and screenshots are embedded as JPEG data URIs.
 
     uv run --with fonttools --with brotli --with pillow python scripts/build_assets.py
 
-Edit the data blocks (HEADER, WORK, AGYHUB, STACK, SECTIONS) and re-run.
+Edit the data blocks (HEADER, WORK, CHATORBIT, STACK, SECTIONS) and re-run.
 Screenshots live in assets/src/ as 1440x900 PNGs of the live sites.
 """
 
@@ -110,23 +110,23 @@ WORK = (
     },
 )
 
-AGYHUB = {
+CHATORBIT = {
     "meta": "PYTHON  ·  CLI + TUI",
-    "title": "agyhub",
+    "title": "ChatOrbit",
     "desc": (
-        "Terminal session manager for",
-        "Google Antigravity: search, tag,",
-        "pin and resume sessions, switch",
-        "accounts. Interface in en / ru / uz.",
+        "Find and resume AI coding chats",
+        "from the terminal: agyhub for",
+        "Antigravity, claudehub for Claude",
+        "Code. Interface in en / ru / uz.",
     ),
-    "domain": "github.com/thefarrukhdev/agyhub",
+    "domain": "github.com/thefarrukhdev/chatorbit",
     "commands": (
-        ("agyhub", "list recent sessions"),
-        ('agyhub -s "vercel"', "search by prompt or tag"),
-        ("agyhub 3", "resume session #3"),
+        ("claudehub", "Claude Code chats, all projects"),
+        ('claudehub -s "vercel"', "search everything you typed"),
+        ("claudehub 3", "resume in its own folder"),
+        ("agyhub", "Antigravity chats"),
         ('agyhub -t "deploy" 3', "name a session"),
         ("agyhub --pin 3", "keep it on top"),
-        ("agyhub --lang uz", "switch interface language"),
         ("agyhub --limits", "quotas across saved accounts"),
     ),
 }
@@ -347,8 +347,8 @@ def work_half(t: Theme, p: dict) -> Svg:
     return svg
 
 
-def agyhub(t: Theme) -> Svg:
-    a = AGYHUB
+def chatorbit(t: Theme) -> Svg:
+    a = CHATORBIT
     h = 460
     svg = Svg(W, h, f'{a["title"]}: {" ".join(a["desc"])}', t)
     svg.card()
@@ -365,7 +365,7 @@ def agyhub(t: Theme) -> Svg:
     svg.line(tx, ty + 44, tx + tw_, ty + 44)
     for i in range(3):
         svg.add(f'<rect x="{tx + 20 + i * 18}" y="{ty + 18}" width="8" height="8" fill="none" stroke="{t.faint}"/>')
-    svg.text(tx + tw_ - 20, ty + 28, "zsh — agyhub", "ms", "end")
+    svg.text(tx + tw_ - 20, ty + 28, "zsh — chatorbit", "ms", "end")
     for i, (cmd, note) in enumerate(a["commands"]):
         y = ty + 92 + i * 44
         svg.text(tx + 24, y, "$", "mc")
@@ -411,7 +411,7 @@ def main() -> None:
             write(f"section-{key}", section(t, key))
         for p in WORK:
             write(f'work-{p["id"]}', work_wide(t, p) if p["layout"] == "wide" else work_half(t, p))
-        write("oss-agyhub", agyhub(t))
+        write("oss-chatorbit", chatorbit(t))
         write("stack", stack(t))
 
 
