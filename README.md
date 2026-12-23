@@ -2,7 +2,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img width="100%" src="assets/header-dark.svg" alt="Farrukh Jumayev. Full-stack engineer, frontend first. Now at INTELLEX GROUP. Tashkent, Uzbekistan." /></picture>
 </p>
 
-I'm a full-stack engineer in Tashkent who spends most of the day on the frontend. Right now I build the web platform at **[INTELLEX GROUP](https://www.intellexgroup.uz)**. Before that I shipped a university alumni portal, the School 21 career hub and a hotel booking platform. I studied at **School 21 (42 Network)**: C, Unix and algorithms, taught through peer review instead of lectures.
+I'm a full-stack engineer in Tashkent who spends most of the day on the frontend. At **[INTELLEX GROUP](https://www.intellexgroup.uz)** I lead the frontend and work on Safaar, a hotel booking platform, and S-Hotel, a guest service platform for hotels. I also built the Kokand University alumni portal and most of the frontend of the School 21 career hub. I studied at **School 21 (42 Network)**: C, Unix and algorithms, taught through peer review instead of lectures.
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg" /><img width="100%" src="assets/section-work-dark.svg" alt="01 Selected work" /></picture>
@@ -17,7 +17,7 @@ I'm a full-stack engineer in Tashkent who spends most of the day on the frontend
 <a href="https://careerhub.21-school.uz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-careerhub-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-careerhub-light.svg" /><img width="49%" src="assets/work-careerhub-dark.svg" alt="CareerHub21: connects School 21 graduates with hiring partners. Next.js, Django REST, shadcn/ui." /></picture></a>
 </p>
 
-Also shipped: **Safaar**, a hotel and travel booking monorepo (Next.js, NestJS, PostgreSQL) · **[BunkerStroy](https://bunkerstroy.uz)**, a B2B building-materials marketplace.
+Also shipped: **[BunkerStroy](https://bunkerstroy.uz)**, a B2B building-materials marketplace.
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-oss-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-oss-light.svg" /><img width="100%" src="assets/section-oss-dark.svg" alt="02 Open source" /></picture>
@@ -29,7 +29,6 @@ Also shipped: **Safaar**, a hotel and travel booking monorepo (Next.js, NestJS, 
 
 - **[fde](https://github.com/thefarrukhdev/fde)**: my Hyprland desktop, built from modular QML components.
 - **[ReactDev](https://github.com/thefarrukhdev/ReactDev)**: accessible React and Tailwind components and hooks I reuse across projects.
-- **[farrukh-terminal](https://github.com/thefarrukhdev/farrukh-terminal)**: zsh and terminal dotfiles.
 - **[portfolio](https://github.com/thefarrukhdev/portfolio)**: source of [thefarrukhdev.vercel.app](https://thefarrukhdev.vercel.app).
 
 <p>
