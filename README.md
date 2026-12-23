@@ -1,15 +1,15 @@
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img width="100%" src="assets/header-dark.svg" alt="Farrukh Jumayev. Full-stack engineer, frontend first. Now at INTELLEX GROUP. Tashkent, Uzbekistan." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img width="100%" src="assets/header-dark.svg" alt="Farrukh Jumayev. Full-stack engineer, frontend first. Now at INTELLEX. Tashkent, Uzbekistan." /></picture>
 </p>
 
-I'm a full-stack engineer in Tashkent who spends most of the day on the frontend. At **[INTELLEX GROUP](https://www.intellexgroup.uz)** I lead the frontend and work on Safaar, a hotel booking platform, and S-Hotel, a guest service platform for hotels. I also built the Kokand University alumni portal and most of the frontend of the School 21 career hub. I studied at **School 21 (42 Network)**: C, Unix and algorithms, taught through peer review instead of lectures.
+I'm a full-stack engineer in Tashkent who spends most of the day on the frontend. At **[INTELLEX](https://www.intellexgroup.uz)** I lead the frontend and work on Safaar, a hotel booking platform, and S-Hotel, a guest service platform for hotels. I also built the Kokand University alumni portal and most of the frontend of the School 21 career hub. I studied at **School 21 (42 Network)**: C, Unix and algorithms, taught through peer review instead of lectures.
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg" /><img width="100%" src="assets/section-work-dark.svg" alt="01 Selected work" /></picture>
 </p>
 
 <p>
-<a href="https://intellexgroup-uz.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-intellex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-intellex-light.svg" /><img width="100%" src="assets/work-intellex-dark.svg" alt="INTELLEX GROUP: site for an engineering studio in Samarkand. Next.js 16, React 19, Tailwind CSS v4, next-intl." /></picture></a>
+<a href="https://intellexgroup-uz.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-intellex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/work-intellex-light.svg" /><img width="100%" src="assets/work-intellex-dark.svg" alt="INTELLEX: site for an engineering studio in Samarkand. Next.js 16, React 19, Tailwind CSS v4, next-intl." /></picture></a>
 </p>
 
 <p>

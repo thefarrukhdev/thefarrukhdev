@@ -59,7 +59,7 @@ HEADER = {
         "production web apps with Next.js, NestJS and TypeScript.",
     ),
     "cells": (
-        ("NOW", "INTELLEX GROUP", "company site, Next.js 16"),
+        ("NOW", "INTELLEX", "company site, Next.js 16"),
         ("SHIPPED", "kualumni.uz", "careerhub · safaar"),
         ("STACK", "Next.js · NestJS", "TypeScript · PostgreSQL"),
         ("SCHOOL", "School 21", "42 Network · 2025–26"),
@@ -78,7 +78,7 @@ WORK = (
         "id": "intellex",
         "layout": "wide",
         "meta": "NOW  ·  2026",
-        "title": "INTELLEX GROUP",
+        "title": "INTELLEX",
         "desc": (
             "Site for an engineering studio",
             "in Samarkand. Three locales,",
